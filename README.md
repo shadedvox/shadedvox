@@ -11,7 +11,7 @@ I’m a second-year MechE at **NSUT** who keeps wandering into electronics and s
 - **[Voxel8](https://github.com/shadedvox/Voxel8)**: my tile for [Hack Club’s shared chip](https://asic.hackclub.com/)
 - **Arsenal’s brain**: a custom STM32 board for my 6-DOF robotic arm (the board is done, the arm is on pause)
 
-### past conquests
+### old ones 
 - **[BeamAnalyser](https://beamanalyser.vercel.app)**: beam reactions, bending moments and deflection, in your browser
 - **[LatticeBoltzmann-AirFoil](https://github.com/shadedvox/LatticeBoltzmann-AirFoil)**: airflow around an airfoil, simulated with the lattice Boltzmann method
 - **[voxpad](https://github.com/shadedvox/voxpad)**: a macropad made for me, with 11 keys, a rotary encoder, an OLED and a XIAO RP2040
