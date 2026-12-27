@@ -21,7 +21,7 @@ I’m a second-year MechE at **NSUT** who keeps wandering into electronics and s
 ### side quests
 
 - Led design for one of the most aerodynamic cars at F1 in Schools India
-- Helped run an inter-school tech fest as VP of my school’s tech club
+- Helped run an inter-school tech fest as VP of my alma mater’s tech club
 - Internships and workshops with IBM, Intel and IIT Delhi
 
 ### off the clock
